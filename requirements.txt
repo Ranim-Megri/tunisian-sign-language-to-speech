@@ -13,4 +13,7 @@ matplotlib
 PyArabic
 pydub
 tqdm
+edge-tts
+soundfile
+scipy
 # picamera2 is installed on the Pi with "sudo apt install python3-picamera2", not with pip.
